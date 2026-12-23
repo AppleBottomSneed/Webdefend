@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 @font-face {
   font-family: 'Clear Sans';
-  src: url(/src/components/assets/fonts/ClearSans-Regular.ttf) format('truetype');
+  src: url('./components/assets/fonts/ClearSans-Regular.ttf') format('truetype');
 }
 
 
